@@ -90,10 +90,4 @@ src/
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - email@example.com
-
-Project Link: [https://github.com/yourusername/hackathon-management-system](https://github.com/yourusername/hackathon-management-system) 
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. 
